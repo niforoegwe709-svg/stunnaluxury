@@ -1,0 +1,190 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #080808;
+  color: white;
+  font-family: 'Montserrat', sans-serif;
+}
+
+header {
+  height: 85px;
+  padding: 0 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #080808;
+}
+
+.logo {
+  color: white;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 27px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-decoration: none;
+}
+/* .logo img {
+    width: 160px;
+    height: auto;
+    display: block;
+} */
+.logo span,
+footer span {
+  color: #c5a45b;
+}
+
+nav {
+  display: flex;
+  gap: 30px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+nav a:hover {
+  color: #c5a45b;
+}
+
+.shop-btn,
+.gold-button {
+  display: inline-block;
+  background: #c5a45b;
+  color: black;
+  padding: 15px 25px;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* MAIN BACKGROUND */
+
+.hero {
+  min-height: 680px;
+  display: flex;
+  align-items: center;
+  padding: 8%;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0,0,0,0.88),
+      rgba(0,0,0,0.35)
+    ),
+    url("stunna\ luxury\ background.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.small-title {
+  color: #c5a45b;
+  letter-spacing: 5px;
+  font-size: 12px;
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(65px, 10vw, 125px);
+  line-height: 0.85;
+  letter-spacing: 5px;
+  margin-bottom: 30px;
+}
+
+.hero h1 span {
+  color: #c5a45b;
+}
+
+.hero-content > p:not(.small-title) {
+  color: #ddd;
+  margin-bottom: 35px;
+  line-height: 1.8;
+}
+
+.shop {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.shop h2,
+.about h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.shop > p:last-child,
+.about p {
+  color: #aaa;
+  line-height: 2;
+}
+
+.about {
+  text-align: center;
+  padding: 100px 20px;
+  background: #111;
+}
+
+footer {
+  background: #080808;
+  text-align: center;
+  padding: 55px 20px;
+  line-height: 2.5;
+}
+
+footer h2 {
+  font-family: 'Cormorant Garamond', serif;
+  letter-spacing: 3px;
+}
+
+footer p {
+  color: #aaa;
+}
+
+@media(max-width: 700px) {
+  header {
+    height: auto;
+    padding: 20px;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  nav {
+    width: 100%;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  nav a {
+    font-size: 10px;
+  }
+
+  .hero {
+    min-height: 550px;
+    padding: 30px;
+    background-position: center;
+  }
+
+  .shop-btn {
+    padding: 12px;
+  }
+}
